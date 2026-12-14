@@ -37,73 +37,281 @@ At the licensing level, the framework is designed to remain open by default unde
 8. [The Bigger Vision](https://roxanneardary.com/the-bigger-vision/)
 9. [Specification Branding License](https://roxanneardary.com/specification-branding-license/)
 
----
-
 ## Energy Specs
 
-- [**AIChauffeur Module Specification**](https://github.com/openarsenalspecs/Energy/blob/58078a660053e56088c03dbb4c1781a8a5eca561/AIChauffeur.md)  
-  [https://roxanneardary.com/aichauffeur/](https://roxanneardary.com/aichauffeur/)  
-  AIChauffeur is an AI driving efficiency coach for vehicles providing real-time guidance. It helps reduce energy loss through smarter braking, coasting, and predictive optimization.
+[**AeroGrid**](https://roxanneardary.com/aerogrid/)  
+[Current AeroGrid specification](https://roxanneardary.com/aerogrid-specification/)  
+AeroGrid is a reusable high-altitude drone platform for distributed atmospheric observation. Its Power Management section covers modular battery systems, solar charging integration, intelligent power optimization, hot-swappable battery modules, and energy usage prediction.
 
-- **CurrenSee**  
-  [https://roxanneardary.com/currensee/](https://roxanneardary.com/currensee/)  
-  CurrenSee is an open-source platform that reveals corporate ownership and supply chains behind all US energy sources. It provides transparency into infrastructure control and national energy dependencies.  
+[**AeroMotive**](https://roxanneardary.com/aeromotive/)  
+[Current AeroMotive specification](https://roxanneardary.com/aeromotive-specification/)  
+AeroMotive is an AI-assisted drone engineering platform covering autonomous flight design, digital simulation, hardware development, testing, production, and fleet operations. Its Advanced Energy Research Plugin covers emerging battery technologies, alternative energy systems, hydrogen fuel cell research, energy storage comparisons, charging infrastructure research, and energy density evaluation.
 
-- **EnerAgent**  
-  [https://roxanneardary.com/eneragent/](https://roxanneardary.com/eneragent/)  
-  EnerAgent is an open-source AI-driven energy management platform for industrial, commercial, and multi-site environments. It optimizes usage through real-time data, predictive analytics, and autonomous decision-making across electricity, gas, and thermal systems.
+[**AIChauffeur**](https://roxanneardary.com/aichauffeur/)  
+[Current AIChauffeur specification](https://roxanneardary.com/aichauffeur-specification/)  
+AIChauffeur helps ICE, hybrid, and electric vehicles waste less energy through smarter braking, coasting, and acceleration. Its predictive energy optimization and regenerative braking assistance identify energy loss, preserve momentum, and adapt coaching to routes, terrain, and driving style.
 
-- **FieldCell Systems**  
-  [https://roxanneardary.com/fieldcellsystems/](https://roxanneardary.com/fieldcellsystems/)  
-  FieldCell Systems is an open-source hydrogen energy storage solution using modular and repairable systems. It provides long-duration power for homes, farms, and microgrids.  
+[**Ambientium**](https://roxanneardary.com/ambientium/)  
+[Current Ambientium specification](https://roxanneardary.com/ambientium-specification/)  
+Ambientium is an open hardware specification for finding and developing materials, devices, construction approaches, and computing architectures for ambient-temperature operation. Its Power Architecture Module evaluates the energy requirements and electrical infrastructure of candidate computing systems, with device- and system-level power modeling, power-density and power conversion analysis, energy efficiency comparison, and energy recovery analysis.
 
-- **FluxGrid Infrastructure**  
-  [https://roxanneardary.com/fluxgridinfrastructure/](https://roxanneardary.com/fluxgridinfrastructure/)  
-  FluxGrid Infrastructure provides wireless EV charging and intelligent grid systems. It enables autonomous, cable-free vehicle charging with integrated safety and energy management.  
+[**Aquatic Forge**](https://roxanneardary.com/aquatic-forge/)  
+[Current Aquatic Forge specification](https://roxanneardary.com/aquatic-forge-specification/)  
+Aquatic Forge is an open source framework for designing and managing local seafood production systems adapted to climate, water, species, infrastructure, and production goals. Its Renewable Energy Plugin models solar generation, battery storage, energy consumption, backup power, and energy resilience.
 
-- [**FuelAI Module Specification**](https://github.com/openarsenalspecs/Energy/blob/ccb003f112cfc32fdd6c1170fd863989ff2968e2/FuelAI.md)    
-  [https://roxanneardary.com/fuelai/](https://roxanneardary.com/fuelai/)  
-  FuelAI is an open-source platform using AI to compare real-time prices across gasoline, electricity, hydrogen, and other fuels. It optimizes routes and energy choices based on actual cost per mile.  
+[**Architecture Intelligence Module**](https://roxanneardary.com/architecture-intelligence-module/)  
+[Current Architecture Intelligence Module specification](https://roxanneardary.com/architecture-intelligence-module-specification/)  
+Architecture Intelligence Module brings energy efficiency analysis to CPU, GPU, AI accelerator, and chiplet architecture evaluation across performance, workload, and bottleneck studies. Its Energy Efficiency Analysis section covers energy-per-operation, energy-per-inference, power utilization, memory and data movement energy, thermal efficiency, and performance-per-watt analysis, and its optional Power and Thermal Plugins add power, energy, and thermal analysis with energy optimization.
 
-- [**HotSide Collective Module Specification**](https://github.com/openarsenalspecs/Energy/blob/67ffc7c7739b60ae5acc690f407b271b6bb11b35/HotSide%20Collective.md)    
-  [https://roxanneardary.com/hotside-collective/](https://roxanneardary.com/hotside-collective/)  
-  HotSide Collective defines an open standard for recovering waste heat from liquid-cooled computing. It converts thermal energy into usable heating for buildings and district networks.
+[**Aureon**](https://roxanneardary.com/aureon/)  
+[Current Aureon specification](https://roxanneardary.com/aureon-specification/)  
+Aureon is an open modular smart jewelry platform for customizable health monitoring, personal safety, automation, and artistic wearable design. Its Energy Harvesting Module covers solar, thermal, motion, and RF energy, with energy storage, harvesting efficiency monitoring, energy-aware scheduling, and an emergency energy reserve.
 
-- [**OpenEnergyOS Module Specification**](https://github.com/openarsenalspecs/Energy/blob/2ac062e77c103cbe9006df8b211a487ddbd1aaea/OpenEnergyStack.md)  
-[https://roxanneardary.com/openenergyos/](https://roxanneardary.com/openenergyos/)  
-OpenEnergyOS is a specification-driven, AGPL-3.0+ modular platform for simulating, planning, and optimizing large-scale energy transition away from oil dependency. It combines physics-based simulation, economic analysis, infrastructure modeling, and legal alignment to help municipalities, states, and national governments build transparent and resilient energy systems.  
+[**Axis Intelligence**](https://roxanneardary.com/axis-intelligence/)  
+[Current Axis Intelligence specification](https://roxanneardary.com/axis-intelligence-specification/)  
+Axis Intelligence is an open-source household ambient AI platform with local AI, voice interaction, spatial audio, smart home control, media, and education features. Its Energy Intelligence Module analyzes household energy behavior, with energy monitoring, appliance usage analysis, HVAC analysis, energy consumption trends, cost estimation, efficiency recommendations, and solar integration.
 
-- [**OpenEnergyStack Module Specification**](https://github.com/openarsenalspecs/Energy/blob/e477a6d48fe8201d71633227aa2527e0e860fc67/OpenEnergyStack.md)    
-  [https://roxanneardary.com/openenergystack/](https://roxanneardary.com/openenergystack/)  
-  OpenEnergyStack is a platform for planning and governing transparent energy infrastructure. It includes mapping, simulation, and tools for building resilient next-generation power systems.
+[**Axis Open**](https://roxanneardary.com/axis-open/)  
+[Current Axis Open specification](https://roxanneardary.com/axis-open-specification/)  
+Axis Open is an open-source initiative for manufacturing turbines for distributed power generation, using modular designs, sustainable casting, and decentralized, globally reproducible production. It develops a globally reproducible turbine manufacturing and casting platform for distributed power generation in the 100 kW and above range, through modular engineering, adaptable casting methods, and locally sourceable materials.
 
-- **Orbital Drive**  
-  [https://roxanneardary.com/orbital-drive/](https://roxanneardary.com/orbital-drive/)  
-  Orbital Drive is an open-source regenerative energy framework for electric vehicles. It coordinates recovery from airflow, braking, heat, motion, and solar input into a unified system.
+[**AxonBot**](https://roxanneardary.com/axonbot/)  
+[Current AxonBot specification](https://roxanneardary.com/axonbot-specification/)  
+AxonBot connects and automates devices and robotic systems across industries through a modular, encrypted platform. Its Sustainability and Energy Plugins monitor energy consumption, optimize efficiency, schedule loads for energy efficiency, and integrate solar and renewable energy systems.
 
-- **Power Transparency Network**  
-  [https://roxanneardary.com/power-transparency-network/](https://roxanneardary.com/power-transparency-network/)  
-  Power Transparency Network is an AGPL 3.0+ open-source intelligence system that maps energy production, ownership, and distribution across the United States. It helps users understand utility structures, market concentration, and pathways toward greater household energy independence.
+[**Blueprint Companion**](https://roxanneardary.com/blueprint-companion/)  
+[Current Blueprint Companion specification](https://roxanneardary.com/blueprint-companion-specification/)  
+Blueprint Companion is an AI-powered homebuilding platform that weighs energy performance alongside design, cost, and construction choices from concept to completion. Its Energy Efficiency and Environmental Performance core module and Solar and Renewable Energy plugin cover energy modeling, solar layout, photovoltaic production, battery sizing, and microgrid design.
 
-- [**RegenMatrix Module Specification**](https://github.com/openarsenalspecs/Energy/blob/96767e3ccc8ac56faebec3cd65aa2102dd6e516e/RegenMatrix.md)    
-  [https://roxanneardary.com/regenmatrix/](https://roxanneardary.com/regenmatrix/)  
-  RegenMatrix is an AI-controlled regenerative energy system for vehicles focused on maximizing energy recapture. It optimizes efficiency through dynamic recovery mechanisms during different driving conditions.
+[**CircuitPath**](https://roxanneardary.com/circuitpath/)  
+[Current CircuitPath specification](https://roxanneardary.com/circuitpath-specification/)  
+CircuitPath models how memory, compute, and accelerator chiplets connect in high-bandwidth AI and HPC packages. Its Thermal & Power Distribution Simulation Agent models power delivery networks, optimizes voltage and power domains, and generates power distribution models and efficiency reports for multi-die systems.
 
-- [**VoltIQ Module Specification**](https://github.com/openarsenalspecs/Energy/blob/31b3b9e67e2cd4daaf7ca288e19dcdb8bdc46a4f/VoltIQ.md)  
-[https://roxanneardary.com/voltiq/](https://roxanneardary.com/voltiq/)  
-VoltIQ is an open AGPL-3.0+ specification that serves as the energy brain for edge devices, providing intelligent power optimization, adaptive energy management, and energy-aware workload scheduling for distributed computing systems. Its modular architecture enables organizations to build efficient, autonomous edge infrastructure with optional support for battery intelligence, renewable energy integration, smart grid connectivity, and AI-driven energy optimization.
+[**ConstructAI**](https://roxanneardary.com/constructai/)  
+[Current ConstructAI specification](https://roxanneardary.com/constructai-specification/)  
+ConstructAI is an open-source AI-powered DIY platform teaching users to build, repair, restore, and maintain objects and systems through guided instructions, visuals, 3D models, and troubleshooting. Its Renewable Energy and Energy Systems Plugin covers solar equipment, small-scale wind, battery fundamentals, energy storage, monitoring, efficiency, and renewable project planning.
 
-- **VoltMesh**  
-  [https://roxanneardary.com/voltmesh/](https://roxanneardary.com/voltmesh/)  
-  VoltMesh is an open mobility platform that replaces proprietary in-car systems with a universal mesh network. It supports vehicle intelligence, EV energy optimization, and fleet coordination.
+[**Crosswater**](https://roxanneardary.com/crosswater/)  
+[Current Crosswater specification](https://roxanneardary.com/crosswater-specification/)  
+Crosswater is an electric amphibious vehicle whose modular power systems support autonomous travel across land and water. Its Charging and Energy Module supports AC shore charging, DC charging, solar charging, renewable energy input management, grid and off-grid compatibility, and energy usage reporting.
 
-- [**WattMind Module Specification**](https://github.com/openarsenalspecs/Energy/blob/cfb35686a1c5d0b033247c6471572cef0a46c62f/WattMind.md)  
-[https://roxanneardary.com/wattmind/](https://roxanneardary.com/wattmind/)  
-WattMind is an open-source distributed energy exchange platform that enables decentralized energy production, storage, and consumption to operate as a real-time, intelligent marketplace. Its modular architecture coordinates energy resources, market settlement, and grid intelligence, creating a scalable foundation for modern distributed energy networks.
+[**CurrenSee**](https://roxanneardary.com/currensee/)  
+CurrenSee: Open-source platform mapping U.S. energy ownership, corporate structures, and supply chains. It maps who owns and controls energy infrastructure, oil, gas, electricity grids, renewable generation, water supply, and fuel supply chains, treating transparent energy ownership as a national security concern.
 
-- [**Wattonomy Module Specification**](https://github.com/openarsenalspecs/Energy/blob/91352a9a8602cff2394096487cf109fc3f754b3f/Wattonomy.md)    
-  [https://roxanneardary.com/wattonomy/](https://roxanneardary.com/wattonomy/)  
-  Wattonomy is an open-source energy decision intelligence platform modeling real-world costs of heating and cooling systems. It incorporates location data, utility rates, incentives, and lifecycle performance for transparent recommendations. 
+[**Distributed Manufacturing Infrastructure**](https://roxanneardary.com/distributed-manufacturing-infrastructure/)  
+[Current Distributed Manufacturing Infrastructure specification](https://roxanneardary.com/distributed-manufacturing-infrastructure-specification/)  
+Distributed Manufacturing Infrastructure is an open-source model for shared factories, giving engineers, inventors, and startups rentable access to machinery, tooling, robotics, storage, and production services. Its Energy Management Plugin supports electricity monitoring, machine-level energy consumption, demand monitoring, energy cost allocation, peak-demand management, energy efficiency analysis, renewable-energy integration, and energy forecasting.
+
+[**EarthMesh**](https://roxanneardary.com/earthmesh/)  
+[Current EarthMesh specification](https://roxanneardary.com/earthmesh-specification/)  
+EarthMesh can connect environmental conditions to the energy systems that depend on weather and demand. Its optional Energy Intelligence Plugin monitors energy consumption and renewable generation, forecasts solar, wind, and energy demand, and supports smart-grid integration and building energy optimization.
+
+[**EnerAgent**](https://roxanneardary.com/eneragent/)  
+EnerAgent is an open-source AI-powered energy management platform for real-time monitoring, forecasting, and optimization across multi-site energy systems, enabling smarter decisions, lower costs, and reduced carbon emissions through advanced analytics, automation, and sustainability-focused intelligence. It brings together real-time data collection, predictive analytics, and autonomous decision-making to help organizations reduce costs, improve efficiency, and lower their carbon footprint across industrial, commercial, and multi-site environments.
+
+[**Enlumen**](https://roxanneardary.com/enlumen/)  
+[Current Enlumen specification](https://roxanneardary.com/enlumen-specification/)  
+Enlumen is an AI-powered electricity billing transparency platform that securely analyzes electric bills, identifies questionable charges and regulatory inconsistencies, and publishes anonymized findings to expose hidden costs. Its Electric Vehicle Charging Intelligence analyzes electricity pricing and billing associated with electric vehicle charging, covering residential charging rates, time-of-use pricing verification, public charging fee comparisons, and demand charge analysis.
+
+[**EvolutionOS**](https://roxanneardary.com/evolutionos/)  
+[Current EvolutionOS specification](https://roxanneardary.com/evolutionos-specification/)  
+EvolutionOS tracks how energy transition forces reshape industry viability over long horizons. Its Energy Transition and Structural Shift Layer models EV adoption, renewable energy penetration, battery cost decline, nuclear and hydrogen expansion, and fossil fuel displacement risk, supplying the energy inputs its viability scoring requires.
+
+[**ExoAtmos**](https://roxanneardary.com/exoatmos/)  
+[Current ExoAtmos specification](https://roxanneardary.com/exoatmos-specification/)  
+ExoAtmos models how energy moves through an atmosphere and shapes weather and habitability. Its Atmospheric Energy Module covers solar energy, radiative transfer, atmospheric heating and cooling, latent and sensible heat, greenhouse effects, energy storage, transport, and balance, and energy intervention modeling, supplying the energy prerequisites for atmospheric simulation.
+
+[**FederAI**](https://roxanneardary.com/federai/)  
+[Current FederAI specification](https://roxanneardary.com/federai-specification/)  
+FederAI is an open-source, modular AI framework built around low-bit computation, sparse intelligence, and hardware optimization for efficient distributed inference. Its Energy Awareness Module measures and reports the resource requirements of AI workloads, with power monitoring, energy per inference, energy per token, tokens per watt, and runtime efficiency measurements.
+
+[**FieldCell Systems**](https://roxanneardary.com/fieldcellsystems/)  
+FieldCell Systems is an open-source hydrogen energy storage platform that converts water into hydrogen for long-duration storage and back into electricity using modular, repairable fuel cell systems designed for homes, farms, and microgrids. It converts water into hydrogen for long-duration storage and back into electricity using modular, repairable fuel cell systems designed for homes, farms, and microgrids.
+
+[**FluxGrid Infrastructure**](https://roxanneardary.com/fluxgridinfrastructure/)  
+FluxGrid Infrastructure is an open-source wireless EV charging system that enables autonomous, cable-free energy transfer through intelligent ground-based platforms with integrated safety, thermal control, and grid management for scalable transportation infrastructure. It enables autonomous, cable-free energy transfer through intelligent ground-based platforms with integrated safety, thermal control, and grid management for scalable transportation infrastructure.
+
+[**FridgeLogic**](https://roxanneardary.com/fridgelogic/)  
+[Current FridgeLogic specification](https://roxanneardary.com/fridgelogic-specification/)  
+FridgeLogic reduces household refrigerator electricity use through intelligent thermal management, predictive cooling, thermal energy storage, and efficient compressor control. Its Energy Monitoring and Optimization Module measures total, compressor, fan, defrost, and standby consumption, tracks peak demand, and distinguishes measured savings from simulated and projected savings.
+
+[**FuelAI**](https://roxanneardary.com/fuelai/)  
+FuelAI is an open-source AI-powered platform that compares gas, electricity, and other energy prices in real time to find the cheapest way to power your journey. It brings together gasoline, diesel, electricity for EV charging, hydrogen, and other alternative fuels into a single unified system, giving users a real-time picture of the true cost of powering a vehicle.
+
+[**HappyHouse**](https://roxanneardary.com/happyhouse/)  
+[Current HappyHouse specification](https://roxanneardary.com/happyhouse-specification/)  
+HappyHouse is an AI-powered home maintenance and property intelligence platform that tracks solar systems alongside appliances, roofs, septic and well water systems, warranties, repairs, parts, and maintenance schedules. Its Solar Module tracks panels, inverters, and batteries, with installation and system specifications, panel-level monitoring and replacement tracking, AI-generated maintenance schedules, and warranty tracking and alerts.
+
+[**HarvestHub**](https://roxanneardary.com/harvesthub/)  
+[Current HarvestHub specification](https://roxanneardary.com/harvesthub-specification/)  
+HarvestHub is an open-source wearable energy harvesting platform that transforms every step into usable electricity through innovative biomechanics, intelligent power generation, and lightweight, comfort-focused design. Its Advanced Energy Storage Plugin expands energy storage and power delivery with additional battery capacity, expandable supercapacitor banks, hot-swappable storage configurations, advanced charging management, and configurable power distribution.
+
+[**HearthMesh**](https://roxanneardary.com/hearthmesh/)  
+[Current HearthMesh specification](https://roxanneardary.com/hearthmesh-specification/)  
+HearthMesh coordinates connected appliances and home devices through one local-first management platform. Its Energy Management Module monitors appliance and whole-home consumption, identifies usage patterns, and coordinates compatible solar and battery systems.
+
+[**HelioLink**](https://roxanneardary.com/heliolink/)  
+HelioLink is a modular, solar-powered orbital AI infrastructure system that transforms continuous sunlight into scalable, autonomous compute in space, extending cloud computing beyond Earth’s energy and physical constraints. It operates as a modular orbital network where energy, computation, and cooling are co-designed for the space environment, directly converting continuous solar energy into distributed computational capacity in orbit.
+
+[**Horizon Framework**](https://roxanneardary.com/horizon-framework/)  
+[Current Horizon Framework specification](https://roxanneardary.com/horizon-framework-specification/)  
+Horizon Framework provides extensible AI architecture standards for organizations that need memory, retrieval, verification, and governed automation. Its optional Energy AI Plugin supports energy infrastructure documentation, operational analysis, maintenance planning, forecasting, and energy-sector research.
+
+[**HotSide Collective**](https://roxanneardary.com/hotside-collective/)  
+HotSide Collective is an open-source thermal infrastructure project that defines a standard for recovering waste heat from liquid-cooled compute systems and converting it into usable hydronic energy for buildings, campuses, and district heating networks through modular, safe, and interoperable system design. It defines a standardized way to recover waste heat from liquid-cooled computing systems and convert it into usable energy for buildings and communities, redistributing it through hydronic systems.
+
+[**InceptID**](https://roxanneardary.com/inceptid/)  
+[Current InceptID specification](https://roxanneardary.com/inceptid-specification/)  
+InceptID is an open-source authenticity specification that creates transparent histories for digital records, images, and datasets. Its Energy & Environmental Science Plugin covers satellite imagery authentication, climate research dataset lineage, energy production record verification, and emissions reporting evidence.
+
+[**InfraOpen**](https://roxanneardary.com/infraopen/)  
+InfraOpen is an open-source utility transparency platform that tracks electricity and internet providers across the U.S., including ownership, board members, billing laws, compliance records, rates, infrastructure coverage, and sustainability metrics in a unified, state-by-state system for public insight and accountability. It organizes complex utility information into one accessible platform, tracking electricity providers across the U.S. with ownership, board members, billing laws, compliance records, rates, and infrastructure coverage.
+
+[**Karma Isles**](https://roxanneardary.com/karma-isles/)  
+[Current Karma Isles specification](https://roxanneardary.com/karma-isles-specification/)  
+Powering a growing island community is central to Karma Isles, an open-source AI-powered civilization simulation game where choices shape development. Its Renewable Energy Management Plugin simulates solar, wind, and hydroelectric generation with energy storage, microgrid management, community distribution, and efficiency.
+
+[**LandWise**](https://roxanneardary.com/landwise/)  
+[Current LandWise specification](https://roxanneardary.com/landwise-specification/)  
+For energy opportunities on private land, LandWise uses AI-powered property analysis and financial modeling to help owners find profitable, sustainable, and meaningful ways to use their land. Its Renewable Energy Plugin evaluates solar farm, wind, and battery storage suitability, grid access, energy leasing, and production and revenue projections.
+
+[**LumenKinetic Network**](https://roxanneardary.com/lumenkinetic-network/)  
+LumenKinetic Network is an open-source modular piezoelectric surface system that converts motion into electrical energy while generating real-time spatial intelligence data, evolving from its initial public concept shared in July 2025 into a scalable energy and sensing infrastructure platform. It transforms mechanical motion, footsteps, vibration, and structural pressure, into usable electrical energy through a distributed grid of intelligent tiles that function as both energy harvesters and sensing nodes.
+
+[**LuminaMine**](https://roxanneardary.com/luminamine/)  
+[Current LuminaMine specification](https://roxanneardary.com/luminamine-specification/)  
+LuminaMine coordinates cryptocurrency mining while balancing profitability, hardware performance, temperature, and operating costs. Its Energy Management Module monitors consumption and efficiency, schedules off-peak mining, integrates electricity rates and renewable availability, and supports energy-aware coin selection.
+
+[**Modulora**](https://roxanneardary.com/modulora/)  
+[Current Modulora specification](https://roxanneardary.com/modulora-specification/)  
+Modulora connects creators and organizations through an AI-powered marketplace for licensing and commercializing technical specifications and modular designs in every industry. Its Renewable Energy Plugin supports solar, wind, hydroelectric, geothermal, and other renewable energy specifications, organizing energy systems, storage components, generation modules, and supporting infrastructure.
+
+[**NeighborhoodGraph**](https://roxanneardary.com/neighborhood-graph/)  
+[Current NeighborhoodGraph specification](https://roxanneardary.com/neighborhood-graph-specification/)  
+NeighborhoodGraph maps housing, ownership, infrastructure, and community data into interactive knowledge graphs and digital twins for understanding how places change. Its Electrical Intelligence covers grid mapping, substation visualization, reliability monitoring, and renewable integration analysis.
+
+[**OpenBid Ledger**](https://roxanneardary.com/openbid-ledger/)  
+[Current OpenBid Ledger specification](https://roxanneardary.com/openbid-ledger-specification/)  
+OpenBid Ledger is an open source specification for auditable auctions with visible bids and tamper-resistant records, centered on digital advertising. Its Energy Auction Plugin supports auctions for electricity, renewable energy, capacity, energy credits, and other applicable energy products, with energy product registration, bid management, reserve prices, and settlement verification.
+
+[**OpenEnergyOS**](https://roxanneardary.com/openenergyos/)  
+OpenEnergyOS is a specification-driven, AGPL-3.0+ modular platform for simulating and optimizing large-scale energy transition away from oil dependency using physics-based, economic, and legal system modeling for governments and municipalities. It provides a full-stack simulation environment for energy systems, modeling electricity, transportation, infrastructure, economics, physics, and regulation as a living set of interconnected specifications.
+
+[**OpenEnergyStack**](https://roxanneardary.com/openenergystack/)  
+[Current OpenEnergyStack specification](https://roxanneardary.com/open-energy-stack-specification/)  
+Open Energy Stack is an open-source, modular platform for planning, designing, operating, and governing modern energy infrastructure with grid intelligence, simulation, transparency, and optional plugin modules. It provides an integrated framework for utilities, governments, municipalities, cooperatives, researchers, and communities to build resilient, transparent, and intelligent energy systems using open standards and collaborative engineering.
+
+[**OpenPump Network**](https://roxanneardary.com/openpump-network/)  
+[Current OpenPump Network specification](https://roxanneardary.com/openpump-network-specification/)  
+OpenPump Network is an open-source, AI-assisted directory for comparing gasoline, diesel, electric vehicle charging, hydrogen, and other transportation energy options by location and price. Its Electric Vehicle Charging Module displays charging connectors, compatibility, advertised charging power, and charging categories, compares energy rates, session fees, idle fees, and time-based pricing, and estimates charging costs using vehicle efficiency and battery data.
+
+[**Orbital Drive**](https://roxanneardary.com/orbital-drive/)  
+[Current Orbital Drive specification](https://roxanneardary.com/orbital-drive-specification/)  
+Orbital Drive is an open-source regenerative energy framework for electric vehicles, designed to recover, manage, and optimize energy from braking, airflow, thermal output, and solar input. Its Central Energy Orchestration Module coordinates energy movement between recovery systems, storage systems, propulsion systems, and auxiliary loads, with unified energy routing, priority-based energy distribution, real-time energy balancing, and system-wide efficiency optimization.
+
+[**PathSafe**](https://roxanneardary.com/pathsafe/)  
+[Current PathSafe specification](https://roxanneardary.com/pathsafe-specification/)  
+PathSafe helps communities coordinate disaster response and recovery through real-time mapping, ground reports, hazard detection, safe routes, and shared resources. Its Power Grid Monitoring Plugin displays electrical outage information, integrates utility and public infrastructure feeds, maps reported power disruptions, and tracks estimated restoration information.
+
+[**Power Transparency Network**](https://roxanneardary.com/power-transparency-network/)  
+Power Transparency Network (PTN) is an AGPL 3.0+ open-source energy intelligence platform that analyzes energy production, utility concentration, infrastructure ownership, and household energy dependency to provide transparency against energy monopolies. It examines how energy is generated at the state level, how it is controlled through utilities and vendors, and who ultimately owns the infrastructure behind those systems.
+
+[**PredictaFlux**](https://roxanneardary.com/predictaflux/)  
+PredictaFlux is a modular AGPL 3.0+ energy intelligence platform that transforms triboelectric micro-energy signals into predictive, optimized, and distributed energy systems using digital twins, physics modeling, and mesh-based coordination. It transforms raw micro-energy pulses generated from friction-based sources into structured data that can be analyzed, forecasted, and optimized across distributed networks.
+
+[**QuantumSun**](https://roxanneardary.com/quantumsun/)  
+[Current QuantumSun specification](https://roxanneardary.com/quantumsun-specification/)  
+QuantumSun is an open-source solar technology initiative developing high-efficiency, economical, modular solar panels using U.S.-sourced materials, advanced photovoltaic technology, and community-driven innovation under AGPL-3.0+. Its Solar Concentration Plugin explores optical systems that increase the amount of sunlight directed toward photovoltaic cells, with passive optical concentration, reflective solar collection systems, concentrator geometry optimization, and optical efficiency measurement.
+
+[**RegenMatrix**](https://roxanneardary.com/regenmatrix/)  
+RegenMatrix is an open-source AI-controlled regenerative energy system for ICE, hybrid, and EV vehicles that uses modular retrofit hardware and adaptive intelligence to optimize energy recovery, improve driving efficiency, and reduce waste in real time across any road or driving condition. It uses modular retrofit hardware and adaptive intelligence to optimize energy recovery, improve driving efficiency, and reduce waste in real time across any road or driving condition.
+
+[**Resonant Home Energy System (RHES)**](https://roxanneardary.com/resonant-home-energy-system/)  
+[Current Resonant Home Energy System (RHES) specification](https://roxanneardary.com/resonant-home-energy-system-specification/)  
+Resonant Home Energy System (RHES) is an open-source residential energy platform combining electromechanical resonance research, rotational energy storage, electrical generation, renewable inputs, and intelligent power management. Its Residential Energy Management Module coordinates generation, storage, conversion, and household consumption, with load prioritization, peak demand management, load scheduling, and grid import and export coordination where supported.
+
+[**SilentCompute**](https://roxanneardary.com/silentcompute/)  
+[Current SilentCompute specification](https://roxanneardary.com/silentcompute-specification/)  
+SilentCompute is an ultra-efficient, modular computing architecture delivering high-speed AI, intelligent memory management, distributed processing, and minimal power consumption. Its Dynamic Power Management controls electrical power consumption across processing, memory, storage, networking, and supporting infrastructure, monitoring actual watt draw and activating and deactivating computational resources according to workload demand.
+
+[**SolarVector**](https://roxanneardary.com/solarvector/)  
+[Current SolarVector specification](https://roxanneardary.com/solarvector-specification/)  
+SolarVector is an open-source residential solar energy management platform featuring intelligent panel tracking, real-time generation monitoring, automated battery management, grid energy routing, and comprehensive kWh accounting. It continuously monitors individual solar panels, analyzes electricity generation, detects equipment failures and reduced performance, and optimizes solar exposure through automated panel positioning.
+
+[**SyncFlow**](https://roxanneardary.com/syncflow/)  
+[Current SyncFlow specification](https://roxanneardary.com/syncflow-specification/)  
+SyncFlow is an efficient, modular framework for synchronizing AI processors, coordinating compute, memory, communication, and workloads across heterogeneous systems. Its Energy Management Module optimizes synchronization and communication according to energy consumption and processor conditions, with processor power monitoring, communication energy estimation, energy-aware processor selection, and performance-per-watt optimization.
+
+[**Thermagenix**](https://roxanneardary.com/thermagenix/)  
+[Current Thermagenix specification](https://roxanneardary.com/thermagenix-specification/)  
+Thermagenix is an open-source thermal imaging and thermography specification with AI-assisted diagnostics, predictive intelligence, simulation, and modular applications across industry, engineering, medicine, and science. Its energy plugins include Energy Inspection, Solar Energy Inspection, Wind Energy Inspection, and Power Generation.
+
+[**TokenCycle 2.0**](https://roxanneardary.com/tokencycle/)  
+[Current TokenCycle 2.0 specification](https://roxanneardary.com/tokencycle-specification/)  
+TokenCycle integrates waste management, recycling, composting, waste-to-energy, IoT, AI, material markets, and community rewards. Its Energy Integration Module connects recovered energy with local energy infrastructure, with electricity and heat generation tracking, combined heat and power integration, renewable energy integration, battery storage integration, and microgrid integration.
+
+[**Vehicle Overlay System (VOS)**](https://roxanneardary.com/vehicle-overlay-system/)  
+[Current Vehicle Overlay System (VOS) specification](https://roxanneardary.com/vehicle-overlay-system-specification/)  
+Vehicle Overlay System (VOS) is an open-source retrofit platform that adds secure AI, satellite links, edge computing, diagnostics, hotspots, and V2X networking to existing vehicles, including electric models. Its Electric Vehicle and Energy Module provides optional energy-management functionality, with electric vehicle telemetry, charging information, smart charging, energy prediction, charging optimization, and vehicle-to-grid coordination.
+
+[**Velyndor**](https://roxanneardary.com/velyndor/)  
+[Current Velyndor specification](https://roxanneardary.com/velyndor-specification/)  
+Velyndor is an open source MMO where eco-conscious crafting, sustainable resources, and community building shape a persistent living world. Its Renewable Energy Plugin adds renewable production, storage, electrical infrastructure, and energy distribution for player settlements.
+
+[**VeritasVote**](https://roxanneardary.com/veritasvote/)  
+[Current VeritasVote specification](https://roxanneardary.com/veritasvote-specification/)  
+VeritasVote is a modular election platform combining secure hardware, transparent software, and paper-backed ballots. Its Power Management Module provides battery backup, graceful shutdown, power monitoring, and low-power alerts.
+
+[**VoltIQ**](https://roxanneardary.com/voltiq/)  
+VoltIQ is an open AGPL-3.0+ specification for intelligent energy optimization in edge devices, providing adaptive power management, AI-driven energy intelligence, workload optimization, thermal awareness, and modular energy management for distributed computing systems. It provides the energy intelligence layer for edge devices, enabling hardware systems to monitor, analyze, and optimize power consumption in real time while reducing waste, improving reliability, and extending operational lifecycles.
+
+[**VoltMesh**](https://roxanneardary.com/voltmesh/)  
+VoltMesh is an open-source, AGPL-licensed mobility platform that replaces proprietary in-car systems with a universal, hardware-agnostic mesh network for real-time vehicle connectivity, EV energy intelligence, and fleet coordination. It replaces proprietary in-car systems with a universal, hardware-agnostic mesh network for real-time vehicle connectivity, EV energy intelligence, and fleet coordination.
+
+[**VoyageVault**](https://roxanneardary.com/voyagevault/)  
+[Current VoyageVault specification](https://roxanneardary.com/voyagevault-specification/)  
+VoyageVault is an open-source, crash-survivable vehicle and aircraft recording system that preserves voice, video, and operational data before, during, and after accidents. Its Independent Emergency Power Module provides dedicated emergency power for critical recording components, maintaining recording operation when primary vehicle or aircraft power is interrupted, with independent backup batteries and battery condition monitoring.
+
+[**WattConduit**](https://roxanneardary.com/wattconduit/)  
+[Current WattConduit specification](https://roxanneardary.com/wattconduit-specification/)  
+WattConduit is an open-source solar energy conduction and battery storage platform featuring intelligent MPPT, power conversion, battery protection, and real-time energy monitoring. It combines intelligent maximum power point tracking, advanced DC-to-DC power conversion, battery charging management, electrical protection, and real-time energy monitoring to transform variable solar energy into controlled, battery-compatible electricity.
+
+[**WattMap**](https://roxanneardary.com/wattmap/)  
+[Current WattMap specification](https://roxanneardary.com/wattmap-specification/)  
+WattMap documents consumer experiences with residential solar companies, installers, financing providers, equipment manufacturers, and utility arrangements. Its Electricity Generation and Compensation Module tracks reported solar production, net metering agreements, utility credits, buyback rates, and discrepancies between promised and actual compensation.
+
+[**WattMind**](https://roxanneardary.com/wattmind/)  
+WattMind is a distributed energy exchange system that enables real-time coordination of decentralized energy production, storage, and consumption through an intelligent mesh-based market and settlement network. It introduces a mesh-based coordination layer where homes, businesses, microgrids, and industrial systems actively participate in real-time energy markets, transforming energy from a static utility service into a dynamic, continuously balanced system.
+
+[**Wattonomy**](https://roxanneardary.com/wattonomy/)  
+Wattonomy is an open-source AI-powered energy decision intelligence platform that models real-world heating, cooling, and utility system costs using local rates, incentives, and lifecycle analysis to provide transparent, source-backed recommendations. It builds detailed financial and energy models accounting for location, climate, utility rates, system efficiency, installation costs, and long-term maintenance, giving users a grounded view of what different systems actually cost over their full lifecycle.
+
+[**WattPulse**](https://roxanneardary.com/wattpulse/)  
+[Current WattPulse specification](https://roxanneardary.com/wattpulse-specification/)  
+WattPulse is an open-source specification for modular battery storage and intelligent electricity management in residential, commercial, and industrial settings. It establishes a scalable architecture for residential, commercial, and industrial applications, with scalable battery systems, renewable energy integration, intelligent automation, and microgrid coordination.
+
+[**Wayfare**](https://roxanneardary.com/wayfare/)  
+[Current Wayfare specification](https://roxanneardary.com/wayfare-specification/)  
+Wayfare is an open source, modular platform connecting riders with autonomous and human-driven vehicles through GPS routing, transparent pricing, AI verification, analytics, and local discovery. Its EV Charging Plugin adds electric vehicle infrastructure support, with charging station discovery, charging availability, route planning with charging stops, charging cost estimates, and energy usage tracking.
+
+---
+
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - [https://roxanneardary.com/](https://roxanneardary.com/)
+
+### Optional
+
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  - Buy the Basket: [https://roxanneardary.com/energy-specifications/](https://roxanneardary.com/energy-specifications/)         
+
+Purchasing a Specification Basket grants the purchaser a perpetual license for attribution-free use of every existing specification included within that category, as well as any additional specifications subsequently added to the category.    
 
 ---
 
@@ -116,7 +324,7 @@ Please note the following:
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
   **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
-- Open Arsenal Energy Specifications are free to use with attribution. A Specification Branding License can be negotiated upon request.
+- Open Arsenal Energy Specifications are free to use with attribution. A Specification Branding License can be negotiated upon request. 
 - The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
   Any update that adds new contributors or modifies attribution should also update `notice.md`. 
 - When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
@@ -124,5 +332,6 @@ Please note the following:
 
 For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
 
-**Open Arsenal Hub**  
-[https://github.com/openarsenalspecs](https://github.com/openarsenalspecs)  
+**Catalog**  
+[Open Arsenal]([https://roxanneardary.com/)  
+[Specification Index](https://roxanneardary.com/wp-content/uploads/spec-index/specification-index.html)  
